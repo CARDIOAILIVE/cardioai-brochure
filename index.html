@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardio AI Global Leadership Program - Brochure</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #1B4F72;
+            --secondary-blue: #2E5A9D;
+            --light-blue: #5DADE2;
+            --accent-red: #E85D75;
+            --dark-red: #C73E57;
+            --success-green: #27AE60;
+            --gold: #F39C12;
+            --background: #F8F9FA;
+            --white: #FFFFFF;
+            --text-dark: #212529;
+            --text-light: #6C757D;
+            --border: #DEE2E6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--background);
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .page-break {
+                page-break-after: always;
+            }
+            .hero {
+                padding: 40px 20px !important;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 50%, var(--light-blue) 100%);
+            color: var(--white);
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><path d="M50 10 L90 90 L10 90 Z" fill="rgba(255,255,255,0.05)"/></svg>') repeat;
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero-subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            font-weight: 300;
+            opacity: 0.95;
+        }
+
+        .hero-tagline {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .hero-badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.2);
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            font-weight: 700;
+            border-bottom: 4px solid var(--accent-red);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .section-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+
+        /* Program Overview */
+        .overview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        /* Module Cards */
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .module-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 5px solid var(--accent-red);
+        }
+
+        .module-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+
+        .module-header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: var(--white);
+            padding: 25px;
+        }
+
+        .module-number {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-bottom: 8px;
+        }
+
+        .module-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .module-duration {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .module-body {
+            padding: 25px;
+        }
+
+        .module-description {
+            color: var(--text-dark);
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .module-topics {
+            list-style: none;
+        }
+
+        .module-topics li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        .module-topics li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-green);
+            font-weight: bold;
+        }
+
+        /* Features Section */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+        }
+
+        .feature-description {
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* Target Audience */
+        .audience-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .audience-item {
+            background: linear-gradient(135deg, var(--light-blue), var(--secondary-blue));
+            color: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* Benefits Section */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .benefit-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid var(--accent-red);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .benefit-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .benefit-description {
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(to bottom, var(--primary-blue), var(--accent-red));
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            flex-direction: row;
+        }
+
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-content {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 45%;
+            position: relative;
+        }
+
+        .timeline-marker {
+            position: absolute;
+            left: 50%;
+            width: 20px;
+            height: 20px;
+            background: var(--accent-red);
+            border: 4px solid var(--white);
+            border-radius: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 0 0 4px var(--primary-blue);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--accent-red), var(--dark-red));
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 20px;
+            margin: 60px 0;
+        }
+
+        .cta-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .cta-text {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--white);
+            color: var(--accent-red);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(255,255,255,0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--accent-red);
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .contact-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--accent-red);
+        }
+
+        .contact-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            color: var(--text-dark);
+            font-size: 1rem;
+        }
+
+        .contact-info a {
+            color: var(--light-blue);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            opacity: 0.9;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero-subtitle {
+                font-size: 1.3rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            .timeline::before {
+                left: 20px;
+            }
+            .timeline-item {
+                flex-direction: row !important;
+            }
+            .timeline-content {
+                width: calc(100% - 60px);
+                margin-left: 40px;
+            }
+            .timeline-marker {
+                left: 20px;
+            }
+        }
+
+        /* Info Box */
+        .info-box {
+            background: linear-gradient(135deg, #E8F4F8, #D6EAF8);
+            border-left: 5px solid var(--light-blue);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+
+        .info-box h3 {
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .info-box p {
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        /* Quote Box */
+        .quote-box {
+            background: var(--white);
+            padding: 30px;
+            border-left: 5px solid var(--accent-red);
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .quote-text {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--text-dark);
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .quote-author {
+            font-weight: 700;
+            color: var(--primary-blue);
+            text-align: right;
+        }
+
+        /* Print Button */
+        .print-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--accent-red);
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 1000;
+        }
+
+        .print-btn:hover {
+            transform: scale(1.1);
+            background: var(--dark-red);
+        }
+    </style>
+</head>
+<body>
+    <!-- Print Button -->
+    <div class="print-btn no-print" onclick="window.print()" title="Print Brochure">
+        🖨️
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <div class="logo">🫀</div>
+            <h1>Cardio AI Global Leadership Program</h1>
+            <p class="hero-subtitle">Executive Training in Cardiovascular AI Innovation</p>
+            <p class="hero-tagline">"Leading the Future of Cardiovascular Medicine Through AI"</p>
+            
+            <div class="hero-badges">
+                <div class="badge">🌍 Global Program</div>
+                <div class="badge">🎓 7 Comprehensive Modules</div>
+                <div class="badge">👨‍⚕️ Expert Faculty</div>
+                <div class="badge">📜 Certificate of Completion</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Program Overview -->
+    <div class="container">
+        <section class="section">
+            <h2 class="section-title">Program Overview</h2>
+            <p class="section-subtitle">Transform Healthcare Leadership Through AI Innovation</p>
+            
+            <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 30px;">
+                The Cardio AI Global Leadership Program is a comprehensive executive training initiative designed 
+                to equip healthcare leaders with the knowledge, skills, and strategic vision needed to lead AI-driven 
+                transformation in cardiovascular medicine. Through a rigorous curriculum spanning 7 modules, participants 
+                gain deep expertise in AI technologies, clinical applications, implementation strategies, and ethical considerations.
+            </p>
+
+            <div class="overview-grid">
+                <div class="stat-card">
+                    <span class="stat-number">7</span>
+                    <span class="stat-label">Comprehensive Modules</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">6-9</span>
+                    <span class="stat-label">Months Duration</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label">Hours of Content</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">Global</span>
+                    <span class="stat-label">Expert Faculty</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-break"></div>
+
+        <!-- Program Modules -->
+        <section class="section">
+            <h2 class="section-title">Program Modules</h2>
+            <p class="section-subtitle">A Comprehensive Curriculum for AI Healthcare Leadership</p>
+
+            <div class="modules-grid">
+                <!-- Module 1 -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <div class="module-number">MODULE 1</div>
+                        <h3 class="module-title">Foundations of Cardiovascular AI Leadership</h3>
+                        <div class="module-duration">⏱️ 4 Weeks • 8-10 hours/week</div>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-description">
+                            Establish foundational understanding of the global CVD crisis, AI/ML fundamentals, 
+                            and strategic leadership principles for healthcare innovation.
+                        </p>
+                        <ul class="module-topics">
+                            <li>Global CVD burden & economics</li>
+                            <li>AI/ML/DL fundamentals</li>
+                            <li>Healthcare ecosystem mapping</li>
+                            <li>Transformational leadership</li>
+                            <li>Change management strategies</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <div class="module-number">MODULE 2</div>
+                        <h3 class="module-title">AI Applications Across Cardiovascular Care</h3>
+                        <div class="module-duration">⏱️ 4 Weeks • 8-10 hours/week</div>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-description">
+                            Deep dive into AI applications across cardiac imaging, electrophysiology, 
+                            heart failure, and interventional cardiology.
+                        </p>
+                        <ul class="module-topics">
+                            <li>AI in cardiac imaging (Echo, MRI, CT)</li>
+                            <li>ECG analysis & wearables</li>
+                            <li>Heart failure prediction & monitoring</li>
+                            <li>AI-guided interventions</li>
+                            <li>Industry case studies (GE, iRhythm, Medtronic)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Module 3 -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <div class="module-number">MODULE 3</div>
+                        <h3 class="module-title">Data Infrastructure & Integration</h3>
+                        <div class="module-duration">⏱️ 4 Weeks • 8-10 hours/week</div>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-description">
+                            Master the technical infrastructure, data governance, and integration 
+                            strategies essential for AI implementation.
+                        </p>
+                        <ul class="module-topics">
+                            <li>EHR integration & interoperability</li>
+                            <li>Cloud computing for healthcare</li>
+                            <li>Data governance & security</li>
+                            <li>MLOps & model deployment</li>
+                            <li>Vendor evaluation frameworks</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Module 4 -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <div class="module-number">MODULE 4</div>
+                        <h3 class="module-title">Clinical Validation & Evidence Generation</h3>
+                        <div class="module-duration">⏱️ 4 Weeks • 8-10 hours/week</div>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-description">
+                            Learn rigorous methodologies for clinical validation, evidence generation, 
+                            and translational research in AI cardiology.
+                        </p>
+                        <ul class="module-topics">
+                            <li>Clinical trial design for AI</li>
+                            <li>Regulatory pathways (FDA/EMA)</li>
+                            <li>Performance metrics & validation</li>
+                            <li>Real-world evidence generation</li>
+                            <li>Publication strategies</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Module 5 -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <div class="module-number">MODULE 5</div>
+                        <h3 class="module-title">Implementation Science & Workflow Integration</h3>
+                        <div class="module-duration">⏱️ 4 Weeks • 8-10 hours/week</div>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-description">
+                            Master implementation science principles and practical strategies 
+                            for seamless AI workflow integration.
+                        </p>
+                        <ul class="module-topics">
+                            <li>Implementation frameworks</li>
+                            <li>Workflow redesign strategies</li>
+                            <li>Clinician training programs</li>
+                            <li>User adoption & engagement</li>
+                            <li>Pilot programs & scaling</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Module 6 -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <div class="module-number">MODULE 6</div>
+                        <h3 class="module-title">Ethics, Equity & Responsible AI</h3>
+                        <div class="module-duration">⏱️ 3 Weeks • 8-10 hours/week</div>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-description">
+                            Address critical ethical considerations, health equity imperatives, 
+                            and frameworks for responsible AI development.
+                        </p>
+                        <ul class="module-topics">
+                            <li>AI ethics frameworks</li>
+                            <li>Bias detection & mitigation</li>
+                            <li>Health equity & SDOH</li>
+                            <li>Patient privacy & consent</li>
+                            <li>Algorithmic transparency</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Module 7 -->
+                <div class="module-card">
+                    <div class="module-header">
+                        <div class="module-number">MODULE 7</div>
+                        <h3 class="module-title">Strategic Planning & Organizational Transformation</h3>
+                        <div class="module-duration">⏱️ 3 Weeks • 10-12 hours/week</div>
+                    </div>
+                    <div class="module-body">
+                        <p class="module-description">
+                            Develop comprehensive strategic plans and lead organizational transformation 
+                            initiatives through capstone project work.
+                        </p>
+                        <ul class="module-topics">
+                            <li>AI strategy development</li>
+                            <li>Business case creation</li>
+                            <li>Resource allocation & budgeting</li>
+                            <li>Organizational change management</li>
+                            <li>Capstone project presentation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-break"></div>
+
+        <!-- Key Features -->
+        <section class="section">
+            <h2 class="section-title">Program Features</h2>
+            <p class="section-subtitle">World-Class Learning Experience</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3 class="feature-title">Expert Faculty</h3>
+                    <p class="feature-description">
+                        Learn from world-renowned cardiologists, AI researchers, and healthcare leaders 
+                        from top institutions globally.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3 class="feature-title">Hybrid Format</h3>
+                    <p class="feature-description">
+                        Flexible combination of self-paced online learning, live virtual sessions, 
+                        and optional in-person workshops.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3 class="feature-title">Real-World Cases</h3>
+                    <p class="feature-description">
+                        Analyze actual implementation cases from leading health systems and develop 
+                        solutions to real challenges.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3 class="feature-title">Peer Network</h3>
+                    <p class="feature-description">
+                        Connect with a global cohort of healthcare leaders facing similar challenges 
+                        and opportunities.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3 class="feature-title">Capstone Project</h3>
+                    <p class="feature-description">
+                        Develop a comprehensive AI implementation strategy for your organization 
+                        with faculty mentorship.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📜</div>
+                    <h3 class="feature-title">Certificate</h3>
+                    <p class="feature-description">
+                        Earn a Certificate of Completion demonstrating mastery of cardiovascular 
+                        AI leadership competencies.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Target Audience -->
+        <section class="section">
+            <h2 class="section-title">Who Should Attend</h2>
+            <p class="section-subtitle">Designed for Healthcare Leaders Ready to Transform Care</p>
+
+            <div class="audience-list">
+                <div class="audience-item">👨‍⚕️ Chief Medical Officers</div>
+                <div class="audience-item">💻 Chief Information Officers</div>
+                <div class="audience-item">🏥 Hospital Administrators</div>
+                <div class="audience-item">❤️ Cardiology Department Chairs</div>
+                <div class="audience-item">📊 Clinical Quality Leaders</div>
+                <div class="audience-item">🔬 Clinical Researchers</div>
+                <div class="audience-item">💡 Healthcare Innovators</div>
+                <div class="audience-item">📈 Health System Executives</div>
+            </div>
+
+            <div class="info-box" style="margin-top: 40px;">
+                <h3>Prerequisites</h3>
+                <p>
+                    <strong>No technical background required.</strong> This program is designed for healthcare 
+                    professionals and leaders who want to understand and lead AI initiatives. Clinical experience 
+                    in cardiovascular medicine or healthcare administration is beneficial but not mandatory.
+                </p>
+            </div>
+        </section>
+
+        <div class="page-break"></div>
+
+        <!-- Program Benefits -->
+        <section class="section">
+            <h2 class="section-title">Program Benefits</h2>
+            <p class="section-subtitle">Transform Your Career and Your Organization</p>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>🎯</span> Strategic Vision
+                    </div>
+                    <p class="benefit-description">
+                        Develop a comprehensive strategic vision for AI integration in your cardiovascular 
+                        service line or health system.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>💡</span> Technical Fluency
+                    </div>
+                    <p class="benefit-description">
+                        Gain technical literacy to effectively communicate with data scientists, engineers, 
+                        and AI vendors.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>🔧</span> Implementation Skills
+                    </div>
+                    <p class="benefit-description">
+                        Master practical frameworks and tools for successful AI implementation 
+                        and workflow integration.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>🌍</span> Global Network
+                    </div>
+                    <p class="benefit-description">
+                        Build lasting relationships with healthcare leaders worldwide facing similar 
+                        AI transformation challenges.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>📊</span> ROI Justification
+                    </div>
+                    <p class="benefit-description">
+                        Learn to build compelling business cases and demonstrate return on investment 
+                        for AI initiatives.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>⚖️</span> Ethical Leadership
+                    </div>
+                    <p class="benefit-description">
+                        Navigate complex ethical considerations and lead responsible, equitable 
+                        AI implementation.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Outcomes -->
+        <section class="section">
+            <h2 class="section-title">Learning Outcomes</h2>
+            <p class="section-subtitle">Comprehensive Competencies for AI Healthcare Leadership</p>
+
+            <div class="info-box">
+                <h3>Upon Completion, Participants Will Be Able To:</h3>
+                <ul style="margin-left: 20px; margin-top: 15px; line-height: 2;">
+                    <li><strong>Analyze</strong> the global burden of cardiovascular disease and identify high-impact opportunities for AI intervention</li>
+                    <li><strong>Evaluate</strong> AI technologies and vendors using rigorous technical and clinical criteria</li>
+                    <li><strong>Design</strong> comprehensive implementation strategies that address technical, clinical, and organizational factors</li>
+                    <li><strong>Navigate</strong> regulatory pathways and develop evidence generation strategies for AI validation</li>
+                    <li><strong>Lead</strong> organizational change initiatives and build coalitions for AI transformation</li>
+                    <li><strong>Address</strong> ethical considerations and promote health equity in AI development and deployment</li>
+                    <li><strong>Develop</strong> business cases and secure resources for AI initiatives</li>
+                    <li><strong>Create</strong> governance frameworks and quality assurance processes for AI systems</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Program Format -->
+        <section class="section">
+            <h2 class="section-title">Program Format</h2>
+            <p class="section-subtitle">Flexible, Hybrid Learning Experience</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 style="color: var(--primary-blue); margin-bottom: 10px;">📚 Self-Paced Learning</h3>
+                        <p>
+                            Access comprehensive video lectures, readings, and interactive exercises 
+                            on your own schedule. Approximately 5-8 hours per week.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 style="color: var(--primary-blue); margin-bottom: 10px;">🎥 Live Virtual Sessions</h3>
+                        <p>
+                            Participate in weekly 2-hour live sessions with expert faculty, 
+                            guest speakers, and cohort discussions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 style="color: var(--primary-blue); margin-bottom: 10px;">💼 Case Analysis</h3>
+                        <p>
+                            Analyze real-world implementation cases from leading health systems 
+                            and develop strategic recommendations.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 style="color: var(--primary-blue); margin-bottom: 10px;">🤝 Peer Collaboration</h3>
+                        <p>
+                            Work in small groups on projects and participate in facilitated 
+                            peer learning discussions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 style="color: var(--primary-blue); margin-bottom: 10px;">🏆 Capstone Project</h3>
+                        <p>
+                            Develop a comprehensive AI implementation strategy for your organization 
+                            with faculty mentorship and peer feedback.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-break"></div>
+
+        <!-- Testimonial -->
+        <div class="quote-box">
+            <p class="quote-text">
+                "The Cardio AI Leadership Program transformed how I approach healthcare innovation. 
+                The combination of technical depth, strategic frameworks, and real-world case studies 
+                gave me the tools and confidence to lead our organization's AI transformation initiative. 
+                Within 6 months of completing the program, we successfully implemented our first 
+                AI-powered clinical decision support system."
+            </p>
+            <p class="quote-author">— Dr. Sarah Johnson, Chief Medical Officer, Regional Health System</p>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="cta-section">
+            <h2 class="cta-title">Ready to Lead the AI Revolution in Cardiology?</h2>
+            <p class="cta-text">Join the next cohort of healthcare leaders transforming cardiovascular care through AI innovation.</p>
+            
+            <div class="cta-buttons">
+                <a href="https://cardioai-leadership-program.vercel.app/" class="btn btn-primary" target="_blank">Apply Now</a>
+                <a href="https://info-request-form.vercel.app/" class="btn btn-secondary" target="_blank">Request Information</a>
+            </div>
+        </div>
+
+        <!-- Contact Information -->
+        <section class="section">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Get in Touch to Learn More</p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3 class="contact-title">Email</h3>
+                    <p class="contact-info">
+                        <a href="/cdn-cgi/l/email-protection#5d2e282d2d322f291d3e3c2f3934323c3431342b38733e3230"><span class="__cf_email__" data-cfemail="51222421213e23251132302335383e30383d3827347f323e3c">[email&#160;protected]</span></a>
+                    </p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h3 class="contact-title">Phone</h3>
+                    <p class="contact-info">
+                        <a href="tel:+16149678728">+1 (614) 967-8728</a>
+                    </p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">🌐</div>
+                    <h3 class="contact-title">Website</h3>
+                    <p class="contact-info">
+                        <a href="https://www.cardioailive.com" target="_blank">www.cardioailive.com</a>
+                    </p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3 class="contact-title">Office Hours</h3>
+                    <p class="contact-info">
+                        Monday-Friday<br>2:00 - 3:00 PM EST
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Details -->
+        <section class="section">
+            <h2 class="section-title">Program Details</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>📅</span> Duration
+                    </div>
+                    <p class="benefit-description">
+                        6-9 months (flexible pacing available)
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>⏰</span> Time Commitment
+                    </div>
+                    <p class="benefit-description">
+                        8-12 hours per week (varies by module)
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>💻</span> Format
+                    </div>
+                    <p class="benefit-description">
+                        Hybrid: Online + Live Virtual Sessions
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>👥</span> Cohort Size
+                    </div>
+                    <p class="benefit-description">
+                        Limited to 30-40 participants per cohort
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>🎓</span> Certificate
+                    </div>
+                    <p class="benefit-description">
+                        Certificate of Completion upon successful graduation
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-title">
+                        <span>🌍</span> Language
+                    </div>
+                    <p class="benefit-description">
+                        English (interpretation available for live sessions)
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3 style="font-size: 1.8rem; margin-bottom: 15px;">🫀 Cardio AI Global Leadership Program</h3>
+            <p>Transforming Cardiovascular Care Through AI Innovation</p>
+            <p>© 2026 Cardio AI Leadership Program. All rights reserved.</p>
+            <p style="margin-top: 20px;">
+                <strong>Program Director:</strong> Sampson Kontomah<br>
+                <a href="/cdn-cgi/l/email-protection#c1b2b4b1b1aeb3b581a2a0b3a5a8aea0a8ada8b7a4efa2aeac" style="color: var(--light-blue); text-decoration: none;"><span class="__cf_email__" data-cfemail="74070104041b060034171506101d1b151d181d02115a171b19">[email&#160;protected]</span></a> | 
+                <a href="tel:+16149678728" style="color: var(--light-blue); text-decoration: none;">+1 (614) 967-8728</a>
+            </p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.query
